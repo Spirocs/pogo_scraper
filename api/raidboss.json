@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29T04:15:57.944181+00:00",
+    "last_updated": "2026-11-29T14:40:01.778306+00:00",
     "raids": [
         {
             "name": "Sun Crown Pikachu",
@@ -3331,22 +3331,6 @@
         }
     ],
     "events": [
-        {
-            "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-            "type": "raid-hour",
-            "start": "2026-11-25T18:00:00",
-            "end": "2026-11-25T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/raidhour20261125/"
-        },
-        {
-            "title": "Noibat Spotlight Hour",
-            "type": "pokémon-spotlight-hour",
-            "start": "2026-11-26T18:00:00",
-            "end": "2026-11-26T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/pokemonspotlighthour2026-11-26/"
-        },
         {
             "title": "Clefable Super Mega Raid Day",
             "type": "raid-day",
