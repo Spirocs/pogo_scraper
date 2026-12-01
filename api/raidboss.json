@@ -1,100 +1,100 @@
 {
-    "last_updated": "2026-11-30T17:37:03.115125+00:00",
+    "last_updated": "2026-12-01T07:59:55.062372+00:00",
     "raids": [
         {
-            "name": "Sun Crown Pikachu",
+            "name": "Staryu",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Moon Crown Pikachu",
+            "name": "Munna",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Espeon wearing a sun scarf",
-            "tier": "3",
+            "name": "Gothita",
+            "tier": "1",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Umbreon wearing a moon scarf",
+            "name": "Komala",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Clefable",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Drampa",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Wyrdeer",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
             "name": "Deoxys (Normal)",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
             "name": "Deoxys (Defense)",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
             "name": "Deoxys (Attack)",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
             "name": "Deoxys (Speed)",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Mega Beedrill",
+            "name": "Mega Metagross",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Houndoom",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Sableye",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Manectric",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-11-30T20:00:00",
+            "start": "2026-12-01T06:00:00",
+            "end": "2026-12-01T10:00:00",
             "source": "leekduck"
         },
         {
@@ -165,166 +165,6 @@
             "name_jp": "デオキシス(ノーマル)",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "デオキシス(アタック)",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "デオキシス(ディフェンス)",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "デオキシス(スピード)",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "トルネロス(けしん)",
-            "tier": "5",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガスピアー",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガヘルガー",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガヤミラミ",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガライボルト",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "エーフィ(太陽スカーフ)",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ブラッキー(月スカーフ)",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "イノムー",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ポッタイシ",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ニョロゾ",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ピカチュウ(月冠)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ピカチュウ(太陽冠)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ヨーギラス",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ミズゴロウ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "マクノシタ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ズガイドス",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-11-25T05:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "デオキシス(ノーマル)",
-            "tier": "5",
-            "is_shadow": false,
             "start": "2026-12-01T05:00:00",
             "end": "2026-12-01T10:00:00",
             "source": "minpoke"
@@ -370,6 +210,30 @@
             "source": "minpoke"
         },
         {
+            "name_jp": "ピクシー",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ジジーロン",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "アヤシシ",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
             "name_jp": "イノムー",
             "tier": "3",
             "is_shadow": true,
@@ -389,6 +253,38 @@
             "name_jp": "ニョロゾ",
             "tier": "3",
             "is_shadow": true,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ヒトデマン",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ムンナ",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ゴチム",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-01T05:00:00",
+            "end": "2026-12-01T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ネッコアラ",
+            "tier": "1",
+            "is_shadow": false,
             "start": "2026-12-01T05:00:00",
             "end": "2026-12-01T10:00:00",
             "source": "minpoke"
@@ -3388,12 +3284,12 @@
             "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
         },
         {
-            "title": "Raid Day",
+            "title": "Clone Special Raid Day",
             "type": "raid-day",
-            "start": "2026-12-19T14:00:00",
-            "end": "2027-02-13T17:00:00",
+            "start": "2026-12-19T00:00:00",
+            "end": "2026-12-19T23:59:00",
             "is_local_time": true,
-            "link": "https://leekduck.com/events/raid-day-december-2026/"
+            "link": "https://leekduck.com/events/clone-special-raid-day-2026/"
         },
         {
             "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
@@ -3658,6 +3554,14 @@
             "end": "2027-02-09T21:00:00+00:00",
             "is_local_time": false,
             "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/"
+        },
+        {
+            "title": "Raid Day",
+            "type": "raid-day",
+            "start": "2027-02-13T14:00:00",
+            "end": "2027-02-13T17:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/raid-day-february-2027/"
         },
         {
             "title": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
@@ -3990,6 +3894,13 @@
             "tier": "Mega",
             "start": "2026-12-09T06:00:00",
             "end": "2026-12-15T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Armored Mewtwo",
+            "tier": "5-star",
+            "start": "2026-12-19T00:00:00",
+            "end": "2026-12-19T23:59:00",
             "source": "leekduck"
         },
         {
