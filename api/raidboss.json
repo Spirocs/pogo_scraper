@@ -1,84 +1,60 @@
 {
-    "last_updated": "2026-12-02T09:37:45.012319+00:00",
+    "last_updated": "2026-12-03T13:59:40.158560+00:00",
     "raids": [
         {
             "name": "Alolan Diglett",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Frillish",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Frillish (Female)",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Sandygast",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Pyukumuku",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Deoxys (Normal)",
+            "name": "Regidrago",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Deoxys (Defense)",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Deoxys (Attack)",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Deoxys (Speed)",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Metagross",
+            "name": "Mega Slowbro",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-02T06:00:00",
+            "start": "2026-12-02T06:00:00",
+            "end": "2026-12-07T20:00:00",
             "source": "leekduck"
         },
         {
@@ -2756,38 +2732,6 @@
     ],
     "events": [
         {
-            "title": "Twilight Wishes",
-            "type": "event",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/twilight-wishes-2026/"
-        },
-        {
-            "title": "Dynamax Cryogonal during Max Monday",
-            "type": "max-mondays",
-            "start": "2026-11-30T06:00:00",
-            "end": "2026-11-30T21:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/max-mondays-2026-11-30/"
-        },
-        {
-            "title": "Twilight Trails",
-            "type": "season",
-            "start": "2026-09-08T10:00:00",
-            "end": "2026-12-01T10:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/season-24-twilight-trails/"
-        },
-        {
-            "title": "GO Pass: November",
-            "type": "go-pass",
-            "start": "2026-11-03T10:00:00",
-            "end": "2026-12-01T10:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/go-pass-november-2026/"
-        },
-        {
             "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
             "type": "raid-battles",
             "start": "2026-11-16T06:00:00",
@@ -3254,10 +3198,26 @@
         {
             "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
             "type": "pokémon-go-tour",
-            "start": "2027-02-18T16:00:00+00:00",
-            "end": "2027-02-21T15:59:59+00:00",
+            "start": "2027-02-19T01:00:00+00:00",
+            "end": "2027-02-21T09:00:00+00:00",
             "is_local_time": false,
             "link": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+        },
+        {
+            "title": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+            "type": "pokémon-go-tour",
+            "start": "2027-02-19T09:00:00+00:00",
+            "end": "2027-02-21T11:00:00+00:00",
+            "is_local_time": false,
+            "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+        },
+        {
+            "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+            "type": "pokémon-go-tour",
+            "start": "2027-02-19T17:00:00+00:00",
+            "end": "2027-02-22T01:00:00+00:00",
+            "is_local_time": false,
+            "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
         },
         {
             "title": "Choose Your Path: Daydream Destinations (February 16, 2027)",
@@ -3268,12 +3228,12 @@
             "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
         },
         {
-            "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+            "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
             "type": "pokémon-go-tour",
-            "start": "2027-02-19T08:00:00+00:00",
-            "end": "2027-02-22T07:59:59+00:00",
+            "start": "2027-02-20T02:00:00+00:00",
+            "end": "2027-02-22T04:00:00+00:00",
             "is_local_time": false,
-            "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+            "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
         },
         {
             "title": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
@@ -3286,8 +3246,8 @@
         {
             "title": "Pokémon GO Tour: Alola - Global 2027",
             "type": "pokémon-go-tour",
-            "start": "2027-02-27T00:00:00",
-            "end": "2027-02-28T23:59:59",
+            "start": "2027-02-27T10:00:00",
+            "end": "2027-02-28T18:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
         },
@@ -3428,48 +3388,6 @@
             "start": "2026-12-02T05:00:00",
             "end": "2027-01-05T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Cresselia",
-            "tier": "5-star",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Darkrai",
-            "tier": "5-star",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Beedrill",
-            "tier": "Mega",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Houndoom",
-            "tier": "Mega",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Sableye",
-            "tier": "Mega",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Manectric",
-            "tier": "Mega",
-            "start": "2026-11-24T10:00:00",
-            "end": "2026-11-30T20:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Shadow Tornadus (Incarnate Forme)",
@@ -3630,6 +3548,83 @@
             "tier": "5-star",
             "start": "2026-12-30T06:00:00",
             "end": "2027-01-05T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Type: Null",
+            "tier": "5-star",
+            "start": "2027-02-19T01:00:00+00:00",
+            "end": "2027-02-21T09:00:00+00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Solgaleo",
+            "tier": "5-star",
+            "start": "2027-02-19T01:00:00+00:00",
+            "end": "2027-02-21T09:00:00+00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Lunala",
+            "tier": "5-star",
+            "start": "2027-02-19T01:00:00+00:00",
+            "end": "2027-02-21T09:00:00+00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Type: Null",
+            "tier": "5-star",
+            "start": "2027-02-19T17:00:00+00:00",
+            "end": "2027-02-22T01:00:00+00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Solgaleo",
+            "tier": "5-star",
+            "start": "2027-02-19T17:00:00+00:00",
+            "end": "2027-02-22T01:00:00+00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Lunala",
+            "tier": "5-star",
+            "start": "2027-02-19T17:00:00+00:00",
+            "end": "2027-02-22T01:00:00+00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Type: Null",
+            "tier": "5-star",
+            "start": "2027-02-27T10:00:00",
+            "end": "2027-02-28T18:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Tapu Koko",
+            "tier": "5-star",
+            "start": "2027-02-27T10:00:00",
+            "end": "2027-02-28T18:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Tapu Lele",
+            "tier": "5-star",
+            "start": "2027-02-27T10:00:00",
+            "end": "2027-02-28T18:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Tapu Bulu",
+            "tier": "5-star",
+            "start": "2027-02-27T10:00:00",
+            "end": "2027-02-28T18:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Tapu Fini",
+            "tier": "5-star",
+            "start": "2027-02-27T10:00:00",
+            "end": "2027-02-28T18:00:00",
             "source": "leekduck"
         }
     ]
