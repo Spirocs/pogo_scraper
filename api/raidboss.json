@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-03T13:59:40.158560+00:00",
+    "last_updated": "2026-12-04T09:20:56.855140+00:00",
     "raids": [
         {
             "name": "Alolan Diglett",
@@ -2732,30 +2732,6 @@
     ],
     "events": [
         {
-            "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-            "type": "raid-battles",
-            "start": "2026-11-16T06:00:00",
-            "end": "2026-12-01T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/"
-        },
-        {
-            "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-            "type": "raid-battles",
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-12-01T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/"
-        },
-        {
-            "title": "Mega Metagross in Mega Raids",
-            "type": "raid-battles",
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-12-01T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/"
-        },
-        {
             "title": "Regidrago Raid Hour",
             "type": "raid-hour",
             "start": "2026-12-02T18:00:00",
@@ -2972,12 +2948,12 @@
             "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
         },
         {
-            "title": "Hatch Day",
+            "title": "Chingling Hatch Day",
             "type": "event",
             "start": "2026-12-26T11:00:00",
             "end": "2026-12-26T17:00:00",
             "is_local_time": true,
-            "link": "https://leekduck.com/events/hatch-day-december-2026/"
+            "link": "https://leekduck.com/events/chingling-hatch-day-2026/"
         },
         {
             "title": "Winter Holiday 2026",
@@ -3388,27 +3364,6 @@
             "start": "2026-12-02T05:00:00",
             "end": "2027-01-05T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Shadow Tornadus (Incarnate Forme)",
-            "tier": "Shadow",
-            "start": "2026-11-16T06:00:00",
-            "end": "2026-12-01T22:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Deoxys (Normal, Defense, Attack, and Speed Formes)",
-            "tier": "5-star",
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-12-01T22:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Metagross",
-            "tier": "Mega",
-            "start": "2026-11-25T06:00:00",
-            "end": "2026-12-01T22:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Mega Slowbro",
