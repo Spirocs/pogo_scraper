@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T04:56:12.208179+00:00",
+    "last_updated": "2026-12-05T14:48:41.064344+00:00",
     "raids": [
         {
             "name": "Alolan Diglett",
@@ -3164,22 +3164,6 @@
         }
     ],
     "events": [
-        {
-            "title": "Regidrago Raid Hour",
-            "type": "raid-hour",
-            "start": "2026-12-02T18:00:00",
-            "end": "2026-12-02T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/raidhour20261202/"
-        },
-        {
-            "title": "Wimpod Spotlight Hour",
-            "type": "pokémon-spotlight-hour",
-            "start": "2026-12-03T18:00:00",
-            "end": "2026-12-03T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-        },
         {
             "title": "Gigantamax Inteleon Max Battle Day",
             "type": "max-battles",
