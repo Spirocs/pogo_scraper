@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-07T17:43:54.011486+00:00",
+    "last_updated": "2026-12-08T05:50:55.631342+00:00",
     "raids": [
         {
             "name": "Alolan Diglett",
@@ -250,6 +250,30 @@
             "source": "minpoke"
         },
         {
+            "name_jp": "ナッシー(アローラ)",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "サイドン",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "カバルドン",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
             "name_jp": "イワーク",
             "tier": "3",
             "is_shadow": true,
@@ -269,6 +293,38 @@
             "name_jp": "オドシシ",
             "tier": "3",
             "is_shadow": true,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ディグダ(アローラ)",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "シェルダー",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "モンジャラ",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-08T05:00:00",
+            "end": "2026-12-08T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "コリンク",
+            "tier": "1",
+            "is_shadow": false,
             "start": "2026-12-08T05:00:00",
             "end": "2026-12-08T10:00:00",
             "source": "minpoke"
@@ -295,62 +351,6 @@
             "is_shadow": true,
             "start": "2026-12-08T05:00:00",
             "end": "2026-12-08T10:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラティアス",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラティオス",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ヒードラン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "コバルオン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "テラキオン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ビリジオン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "レジエレキ",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
             "source": "minpoke"
         },
         {
@@ -2661,14 +2661,6 @@
     ],
     "events": [
         {
-            "title": "Gigantamax Inteleon Max Battle Day",
-            "type": "max-battles",
-            "start": "2026-12-05T14:00:00",
-            "end": "2026-12-05T17:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/"
-        },
-        {
             "title": "Tropical Paradise",
             "type": "event",
             "start": "2026-12-01T10:00:00",
@@ -2709,7 +2701,7 @@
             "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
         },
         {
-            "title": "Unannounced Raid Hour",
+            "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
             "type": "raid-hour",
             "start": "2026-12-09T18:00:00",
             "end": "2026-12-09T19:00:00",
