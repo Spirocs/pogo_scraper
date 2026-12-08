@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-08T05:50:55.631342+00:00",
+    "last_updated": "2026-12-08T17:20:08.868670+00:00",
     "raids": [
         {
             "name": "Alolan Diglett",
@@ -112,118 +112,6 @@
             "start": "2026-12-02T06:00:00",
             "end": "2027-01-05T20:00:00",
             "source": "leekduck"
-        },
-        {
-            "name_jp": "レジドラゴ",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ディアルガ",
-            "tier": "5",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガヤドラン",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ナマコブシ",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "イワーク",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラプラス",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "オドシシ",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ディグダ(アローラ)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "プルリル(オス)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "プルリル(メス)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "スナバァ",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ミニリュウ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "サボネア",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "マーイーカ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "minpoke"
         },
         {
             "name_jp": "レジドラゴ",
