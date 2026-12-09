@@ -1,60 +1,68 @@
 {
-    "last_updated": "2026-12-09T02:58:21.629575+00:00",
+    "last_updated": "2026-12-09T19:32:36.213670+00:00",
     "raids": [
         {
-            "name": "Alolan Diglett",
+            "name": "Bagon",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Frillish",
+            "name": "Litten",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Frillish (Female)",
+            "name": "Frigibax",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Sandygast",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Pyukumuku",
+            "name": "Raichu",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Garchomp",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Rillaboom",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
             "source": "leekduck"
         },
         {
             "name": "Regidrago",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
             "source": "leekduck"
         },
         {
             "name": "Mega Slowbro",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-07T20:00:00",
+            "start": "2026-12-08T10:00:00",
+            "end": "2026-12-09T06:00:00",
             "source": "leekduck"
         },
         {
@@ -112,126 +120,6 @@
             "start": "2026-12-02T06:00:00",
             "end": "2027-01-05T20:00:00",
             "source": "leekduck"
-        },
-        {
-            "name_jp": "レジドラゴ",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ディアルガ",
-            "tier": "5",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガヤドラン",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ライチュウ",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ガブリアス",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ゴリランダー",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "イワーク",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラプラス",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "オドシシ",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "タツベイ",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ニャビー",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "セビエ",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ミニリュウ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "サボネア",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "マーイーカ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-08T21:00:00",
-            "source": "minpoke"
         },
         {
             "name_jp": "ラティアス",
@@ -2421,14 +2309,6 @@
     ],
     "events": [
         {
-            "title": "Tropical Paradise",
-            "type": "event",
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-07T20:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/tropical-paradise-2026/"
-        },
-        {
             "title": "Dynamax Deino during Max Monday",
             "type": "max-mondays",
             "start": "2026-12-07T06:00:00",
@@ -3029,13 +2909,6 @@
             "start": "2026-12-02T05:00:00",
             "end": "2027-01-05T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Mega Slowbro",
-            "tier": "Mega",
-            "start": "2026-12-01T10:00:00",
-            "end": "2026-12-07T20:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Mega Slowbro",
