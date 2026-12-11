@@ -1,68 +1,124 @@
 {
-    "last_updated": "2026-12-11T04:55:02.870716+00:00",
+    "last_updated": "2026-12-11T22:33:41.589546+00:00",
     "raids": [
         {
             "name": "Bagon",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Litten",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Frigibax",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Raichu",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Garchomp",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Rillaboom",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Latias",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Latios",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Heatran",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Cobalion",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Terrakion",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Virizion",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Regieleki",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Regidrago",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Mega Slowbro",
+            "name": "Mega Gengar",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-09T06:00:00",
+            "start": "2026-12-09T06:00:00",
+            "end": "2026-12-14T20:00:00",
             "source": "leekduck"
         },
         {
@@ -2309,46 +2365,6 @@
     ],
     "events": [
         {
-            "title": "Dynamax Deino during Max Monday",
-            "type": "max-mondays",
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-07T21:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/max-mondays-2026-12-07/"
-        },
-        {
-            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-            "type": "go-battle-league",
-            "start": "2026-12-01T21:00:00+00:00",
-            "end": "2027-02-02T21:00:00+00:00",
-            "is_local_time": false,
-            "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/"
-        },
-        {
-            "title": "Mega Slowbro in Mega Raids",
-            "type": "raid-battles",
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-08T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/"
-        },
-        {
-            "title": "Regidrago in 5-star Raid Battles",
-            "type": "raid-battles",
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-08T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/"
-        },
-        {
-            "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-            "type": "raid-hour",
-            "start": "2026-12-09T18:00:00",
-            "end": "2026-12-09T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/raidhour20261209/"
-        },
-        {
             "title": "Starly Spotlight Hour",
             "type": "pokémon-spotlight-hour",
             "start": "2026-12-10T18:00:00",
@@ -2587,6 +2603,14 @@
             "end": "2027-01-05T10:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/go-pass-december-2026/"
+        },
+        {
+            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+            "type": "go-battle-league",
+            "start": "2026-12-29T21:00:00+00:00",
+            "end": "2027-02-02T21:00:00+00:00",
+            "is_local_time": false,
+            "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/"
         },
         {
             "title": "Shadow Dialga in Shadow Raids",
@@ -2909,20 +2933,6 @@
             "start": "2026-12-02T05:00:00",
             "end": "2027-01-05T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Mega Slowbro",
-            "tier": "Mega",
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-08T22:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Regidrago",
-            "tier": "5-star",
-            "start": "2026-12-02T06:00:00",
-            "end": "2026-12-08T22:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Latias",
