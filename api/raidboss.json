@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-11T22:33:41.589546+00:00",
+    "last_updated": "2026-12-12T12:43:02.533179+00:00",
     "raids": [
         {
             "name": "Bagon",
@@ -572,15 +572,6 @@
             "is_active_tab": true
         },
         {
-            "name_jp": "ニャスパー",
-            "raw_name_jp": "ニャスパー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": true
-        },
-        {
             "name_jp": "マーイーカ",
             "raw_name_jp": "マーイーカ",
             "level": "tier_1",
@@ -736,6 +727,15 @@
         {
             "name_jp": "ダルマッカ",
             "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-12-07T06:00:00",
+            "end": "2026-12-13T21:00:00",
+            "is_active_tab": true
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
             "level": "tier_2",
             "is_gmax": false,
             "start": "2026-12-07T06:00:00",
@@ -1076,15 +1076,6 @@
             "is_active_tab": false
         },
         {
-            "name_jp": "ニャスパー",
-            "raw_name_jp": "ニャスパー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-14T06:00:00",
-            "end": "2026-12-20T21:00:00",
-            "is_active_tab": false
-        },
-        {
             "name_jp": "マーイーカ",
             "raw_name_jp": "マーイーカ",
             "level": "tier_1",
@@ -1231,6 +1222,15 @@
         {
             "name_jp": "ダルマッカ",
             "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-12-14T06:00:00",
+            "end": "2026-12-20T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
             "level": "tier_2",
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
@@ -1580,15 +1580,6 @@
             "is_active_tab": false
         },
         {
-            "name_jp": "ニャスパー",
-            "raw_name_jp": "ニャスパー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-21T06:00:00",
-            "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
-        },
-        {
             "name_jp": "マーイーカ",
             "raw_name_jp": "マーイーカ",
             "level": "tier_1",
@@ -1735,6 +1726,15 @@
         {
             "name_jp": "ダルマッカ",
             "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-12-21T06:00:00",
+            "end": "2026-12-27T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
             "level": "tier_2",
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
@@ -2084,15 +2084,6 @@
             "is_active_tab": false
         },
         {
-            "name_jp": "ニャスパー",
-            "raw_name_jp": "ニャスパー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-28T06:00:00",
-            "end": "2027-01-03T21:00:00",
-            "is_active_tab": false
-        },
-        {
             "name_jp": "マーイーカ",
             "raw_name_jp": "マーイーカ",
             "level": "tier_1",
@@ -2239,6 +2230,15 @@
         {
             "name_jp": "ダルマッカ",
             "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-12-28T06:00:00",
+            "end": "2027-01-03T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
             "level": "tier_2",
             "is_gmax": false,
             "start": "2026-12-28T06:00:00",
