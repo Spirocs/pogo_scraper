@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-14T02:46:39.032418+00:00",
+    "last_updated": "2026-12-14T23:43:16.073268+00:00",
     "raids": [
         {
             "name": "Bagon",
@@ -352,6 +352,262 @@
             "start": "2026-12-09T05:00:00",
             "end": "2026-12-14T20:00:00",
             "source": "minpoke"
+        },
+        {
+            "name_jp": "ラティアス",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ラティオス",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ヒードラン",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "コバルオン",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "テラキオン",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ビリジオン",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "レジエレキ",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "レジドラゴ",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ディアルガ",
+            "tier": "5",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "メガゲンガー",
+            "tier": "Mega",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ソーナンス",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "チリーン",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ウォーグル",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "イワーク",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ラプラス",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "オドシシ",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ヤミラミ",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "アサナン",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ドッコラー",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "デスマス",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ミニリュウ",
+            "tier": "1",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "サボネア",
+            "tier": "1",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "マーイーカ",
+            "tier": "1",
+            "is_shadow": true,
+            "start": "2026-12-15T05:00:00",
+            "end": "2026-12-15T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ホウオウ",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ディアルガ",
+            "tier": "5",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "メガエアームド",
+            "tier": "Mega",
+            "is_shadow": false,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "イワーク",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ラプラス",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "オドシシ",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ミニリュウ",
+            "tier": "1",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "サボネア",
+            "tier": "1",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "マーイーカ",
+            "tier": "1",
+            "is_shadow": true,
+            "start": "2026-12-16T05:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "minpoke"
         }
     ],
     "max_battles": [
@@ -360,510 +616,6 @@
             "raw_name_jp": "ヒトカゲ",
             "level": "tier_1",
             "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ゼニガメ",
-            "raw_name_jp": "ゼニガメ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ピカチュウ",
-            "raw_name_jp": "ピカチュウ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "キャタピー",
-            "raw_name_jp": "キャタピー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ガーディ",
-            "raw_name_jp": "ガーディ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ケーシィ",
-            "raw_name_jp": "ケーシィ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ゴース",
-            "raw_name_jp": "ゴース",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "クラブ",
-            "raw_name_jp": "クラブ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "サイホーン",
-            "raw_name_jp": "サイホーン",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "コイキング",
-            "raw_name_jp": "コイキング",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "オムナイト",
-            "raw_name_jp": "オムナイト",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "カブト",
-            "raw_name_jp": "カブト",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "フシギダネ",
-            "raw_name_jp": "フシギダネ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ホーホー",
-            "raw_name_jp": "ホーホー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ラルトス",
-            "raw_name_jp": "ラルトス",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ナックラー",
-            "raw_name_jp": "ナックラー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "タマザラシ",
-            "raw_name_jp": "タマザラシ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ミツハニー",
-            "raw_name_jp": "ミツハニー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "マメパト",
-            "raw_name_jp": "マメパト",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ダンゴロ",
-            "raw_name_jp": "ダンゴロ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "コロモリ",
-            "raw_name_jp": "コロモリ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "モグリュー",
-            "raw_name_jp": "モグリュー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "モンメン",
-            "raw_name_jp": "モンメン",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ヤブクロン",
-            "raw_name_jp": "ヤブクロン",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "マーイーカ",
-            "raw_name_jp": "マーイーカ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "アマカジ",
-            "raw_name_jp": "アマカジ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ホシガリス",
-            "raw_name_jp": "ホシガリス",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ウールー",
-            "raw_name_jp": "ウールー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "サルノリ",
-            "raw_name_jp": "サルノリ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ヒバニー",
-            "raw_name_jp": "ヒバニー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "メッソン",
-            "raw_name_jp": "メッソン",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ココガラ",
-            "raw_name_jp": "ココガラ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ヤクデ",
-            "raw_name_jp": "ヤクデ",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ミブリム",
-            "raw_name_jp": "ミブリム",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "モノズ",
-            "raw_name_jp": "モノズ",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ワンリキー",
-            "raw_name_jp": "ワンリキー",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "イーブイ",
-            "raw_name_jp": "イーブイ",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ツボツボ",
-            "raw_name_jp": "ツボツボ",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ニューラ",
-            "raw_name_jp": "ニューラ",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ホエルコ",
-            "raw_name_jp": "ホエルコ",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ヒンバス",
-            "raw_name_jp": "ヒンバス",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ダルマッカ",
-            "raw_name_jp": "ダルマッカ",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ニャスパー",
-            "raw_name_jp": "ニャスパー",
-            "level": "tier_2",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "サワムラー",
-            "raw_name_jp": "サワムラー",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "エビワラー",
-            "raw_name_jp": "エビワラー",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "エレブー",
-            "raw_name_jp": "エレブー",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ブーバー",
-            "raw_name_jp": "ブーバー",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ラッキー",
-            "raw_name_jp": "ラッキー",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "カポエラー",
-            "raw_name_jp": "カポエラー",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ヤミラミ",
-            "raw_name_jp": "ヤミラミ",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ダンバル",
-            "raw_name_jp": "ダンバル",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "フリージオ",
-            "raw_name_jp": "フリージオ",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "モノズ",
-            "raw_name_jp": "モノズ",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ナゲツケサル",
-            "raw_name_jp": "ナゲツケサル",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ジジーロン",
-            "raw_name_jp": "ジジーロン",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "タイレーツ",
-            "raw_name_jp": "タイレーツ",
-            "level": "tier_3",
-            "is_gmax": false,
-            "start": "2026-12-07T06:00:00",
-            "end": "2026-12-13T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "ヒトカゲ",
-            "raw_name_jp": "ヒトカゲ",
-            "level": "tier_1",
-            "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
             "is_active_tab": true
@@ -2360,6 +2112,2067 @@
             "is_gmax": false,
             "start": "2026-12-28T06:00:00",
             "end": "2027-01-03T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンゴロ",
+            "raw_name_jp": "ダンゴロ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒトカゲ",
+            "raw_name_jp": "ヒトカゲ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゼニガメ",
+            "raw_name_jp": "ゼニガメ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ピカチュウ",
+            "raw_name_jp": "ピカチュウ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "キャタピー",
+            "raw_name_jp": "キャタピー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ガーディ",
+            "raw_name_jp": "ガーディ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ケーシィ",
+            "raw_name_jp": "ケーシィ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゴース",
+            "raw_name_jp": "ゴース",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "クラブ",
+            "raw_name_jp": "クラブ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サイホーン",
+            "raw_name_jp": "サイホーン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コイキング",
+            "raw_name_jp": "コイキング",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "オムナイト",
+            "raw_name_jp": "オムナイト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カブト",
+            "raw_name_jp": "カブト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フシギダネ",
+            "raw_name_jp": "フシギダネ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホーホー",
+            "raw_name_jp": "ホーホー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラルトス",
+            "raw_name_jp": "ラルトス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナックラー",
+            "raw_name_jp": "ナックラー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タマザラシ",
+            "raw_name_jp": "タマザラシ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミツハニー",
+            "raw_name_jp": "ミツハニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マメパト",
+            "raw_name_jp": "マメパト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コロモリ",
+            "raw_name_jp": "コロモリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モグリュー",
+            "raw_name_jp": "モグリュー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モンメン",
+            "raw_name_jp": "モンメン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤブクロン",
+            "raw_name_jp": "ヤブクロン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マーイーカ",
+            "raw_name_jp": "マーイーカ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "アマカジ",
+            "raw_name_jp": "アマカジ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホシガリス",
+            "raw_name_jp": "ホシガリス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ウールー",
+            "raw_name_jp": "ウールー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サルノリ",
+            "raw_name_jp": "サルノリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒバニー",
+            "raw_name_jp": "ヒバニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "メッソン",
+            "raw_name_jp": "メッソン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ココガラ",
+            "raw_name_jp": "ココガラ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤクデ",
+            "raw_name_jp": "ヤクデ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミブリム",
+            "raw_name_jp": "ミブリム",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ワンリキー",
+            "raw_name_jp": "ワンリキー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "イーブイ",
+            "raw_name_jp": "イーブイ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ツボツボ",
+            "raw_name_jp": "ツボツボ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニューラ",
+            "raw_name_jp": "ニューラ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホエルコ",
+            "raw_name_jp": "ホエルコ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒンバス",
+            "raw_name_jp": "ヒンバス",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダルマッカ",
+            "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サワムラー",
+            "raw_name_jp": "サワムラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エビワラー",
+            "raw_name_jp": "エビワラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エレブー",
+            "raw_name_jp": "エレブー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ブーバー",
+            "raw_name_jp": "ブーバー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラッキー",
+            "raw_name_jp": "ラッキー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カポエラー",
+            "raw_name_jp": "カポエラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤミラミ",
+            "raw_name_jp": "ヤミラミ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンバル",
+            "raw_name_jp": "ダンバル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フリージオ",
+            "raw_name_jp": "フリージオ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モノズ",
+            "raw_name_jp": "モノズ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナゲツケサル",
+            "raw_name_jp": "ナゲツケサル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ジジーロン",
+            "raw_name_jp": "ジジーロン",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タイレーツ",
+            "raw_name_jp": "タイレーツ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤドン",
+            "raw_name_jp": "ヤドン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒトカゲ",
+            "raw_name_jp": "ヒトカゲ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゼニガメ",
+            "raw_name_jp": "ゼニガメ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ピカチュウ",
+            "raw_name_jp": "ピカチュウ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "キャタピー",
+            "raw_name_jp": "キャタピー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ガーディ",
+            "raw_name_jp": "ガーディ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ケーシィ",
+            "raw_name_jp": "ケーシィ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゴース",
+            "raw_name_jp": "ゴース",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "クラブ",
+            "raw_name_jp": "クラブ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サイホーン",
+            "raw_name_jp": "サイホーン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コイキング",
+            "raw_name_jp": "コイキング",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "オムナイト",
+            "raw_name_jp": "オムナイト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カブト",
+            "raw_name_jp": "カブト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フシギダネ",
+            "raw_name_jp": "フシギダネ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホーホー",
+            "raw_name_jp": "ホーホー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラルトス",
+            "raw_name_jp": "ラルトス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナックラー",
+            "raw_name_jp": "ナックラー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タマザラシ",
+            "raw_name_jp": "タマザラシ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミツハニー",
+            "raw_name_jp": "ミツハニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マメパト",
+            "raw_name_jp": "マメパト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンゴロ",
+            "raw_name_jp": "ダンゴロ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コロモリ",
+            "raw_name_jp": "コロモリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モグリュー",
+            "raw_name_jp": "モグリュー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モンメン",
+            "raw_name_jp": "モンメン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤブクロン",
+            "raw_name_jp": "ヤブクロン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マーイーカ",
+            "raw_name_jp": "マーイーカ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "アマカジ",
+            "raw_name_jp": "アマカジ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホシガリス",
+            "raw_name_jp": "ホシガリス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ウールー",
+            "raw_name_jp": "ウールー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サルノリ",
+            "raw_name_jp": "サルノリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒバニー",
+            "raw_name_jp": "ヒバニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "メッソン",
+            "raw_name_jp": "メッソン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ココガラ",
+            "raw_name_jp": "ココガラ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤクデ",
+            "raw_name_jp": "ヤクデ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミブリム",
+            "raw_name_jp": "ミブリム",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ワンリキー",
+            "raw_name_jp": "ワンリキー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "イーブイ",
+            "raw_name_jp": "イーブイ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ツボツボ",
+            "raw_name_jp": "ツボツボ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニューラ",
+            "raw_name_jp": "ニューラ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホエルコ",
+            "raw_name_jp": "ホエルコ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒンバス",
+            "raw_name_jp": "ヒンバス",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダルマッカ",
+            "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サワムラー",
+            "raw_name_jp": "サワムラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エビワラー",
+            "raw_name_jp": "エビワラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エレブー",
+            "raw_name_jp": "エレブー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ブーバー",
+            "raw_name_jp": "ブーバー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラッキー",
+            "raw_name_jp": "ラッキー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カポエラー",
+            "raw_name_jp": "カポエラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤミラミ",
+            "raw_name_jp": "ヤミラミ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンバル",
+            "raw_name_jp": "ダンバル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フリージオ",
+            "raw_name_jp": "フリージオ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モノズ",
+            "raw_name_jp": "モノズ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナゲツケサル",
+            "raw_name_jp": "ナゲツケサル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ジジーロン",
+            "raw_name_jp": "ジジーロン",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タイレーツ",
+            "raw_name_jp": "タイレーツ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒドイデ",
+            "raw_name_jp": "ヒドイデ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒトカゲ",
+            "raw_name_jp": "ヒトカゲ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゼニガメ",
+            "raw_name_jp": "ゼニガメ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ピカチュウ",
+            "raw_name_jp": "ピカチュウ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "キャタピー",
+            "raw_name_jp": "キャタピー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ガーディ",
+            "raw_name_jp": "ガーディ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ケーシィ",
+            "raw_name_jp": "ケーシィ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤドン",
+            "raw_name_jp": "ヤドン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゴース",
+            "raw_name_jp": "ゴース",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "クラブ",
+            "raw_name_jp": "クラブ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サイホーン",
+            "raw_name_jp": "サイホーン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コイキング",
+            "raw_name_jp": "コイキング",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "オムナイト",
+            "raw_name_jp": "オムナイト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カブト",
+            "raw_name_jp": "カブト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フシギダネ",
+            "raw_name_jp": "フシギダネ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホーホー",
+            "raw_name_jp": "ホーホー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラルトス",
+            "raw_name_jp": "ラルトス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナックラー",
+            "raw_name_jp": "ナックラー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タマザラシ",
+            "raw_name_jp": "タマザラシ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミツハニー",
+            "raw_name_jp": "ミツハニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マメパト",
+            "raw_name_jp": "マメパト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンゴロ",
+            "raw_name_jp": "ダンゴロ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コロモリ",
+            "raw_name_jp": "コロモリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モグリュー",
+            "raw_name_jp": "モグリュー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モンメン",
+            "raw_name_jp": "モンメン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤブクロン",
+            "raw_name_jp": "ヤブクロン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マーイーカ",
+            "raw_name_jp": "マーイーカ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "アマカジ",
+            "raw_name_jp": "アマカジ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホシガリス",
+            "raw_name_jp": "ホシガリス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ウールー",
+            "raw_name_jp": "ウールー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サルノリ",
+            "raw_name_jp": "サルノリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒバニー",
+            "raw_name_jp": "ヒバニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "メッソン",
+            "raw_name_jp": "メッソン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ココガラ",
+            "raw_name_jp": "ココガラ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤクデ",
+            "raw_name_jp": "ヤクデ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミブリム",
+            "raw_name_jp": "ミブリム",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ワンリキー",
+            "raw_name_jp": "ワンリキー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "イーブイ",
+            "raw_name_jp": "イーブイ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ツボツボ",
+            "raw_name_jp": "ツボツボ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニューラ",
+            "raw_name_jp": "ニューラ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホエルコ",
+            "raw_name_jp": "ホエルコ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒンバス",
+            "raw_name_jp": "ヒンバス",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダルマッカ",
+            "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サワムラー",
+            "raw_name_jp": "サワムラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エビワラー",
+            "raw_name_jp": "エビワラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エレブー",
+            "raw_name_jp": "エレブー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ブーバー",
+            "raw_name_jp": "ブーバー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラッキー",
+            "raw_name_jp": "ラッキー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カポエラー",
+            "raw_name_jp": "カポエラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤミラミ",
+            "raw_name_jp": "ヤミラミ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンバル",
+            "raw_name_jp": "ダンバル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フリージオ",
+            "raw_name_jp": "フリージオ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モノズ",
+            "raw_name_jp": "モノズ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナゲツケサル",
+            "raw_name_jp": "ナゲツケサル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ジジーロン",
+            "raw_name_jp": "ジジーロン",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タイレーツ",
+            "raw_name_jp": "タイレーツ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナックラー",
+            "raw_name_jp": "ナックラー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒトカゲ",
+            "raw_name_jp": "ヒトカゲ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゼニガメ",
+            "raw_name_jp": "ゼニガメ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ピカチュウ",
+            "raw_name_jp": "ピカチュウ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "キャタピー",
+            "raw_name_jp": "キャタピー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ガーディ",
+            "raw_name_jp": "ガーディ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ケーシィ",
+            "raw_name_jp": "ケーシィ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤドン",
+            "raw_name_jp": "ヤドン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ゴース",
+            "raw_name_jp": "ゴース",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "クラブ",
+            "raw_name_jp": "クラブ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サイホーン",
+            "raw_name_jp": "サイホーン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コイキング",
+            "raw_name_jp": "コイキング",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "オムナイト",
+            "raw_name_jp": "オムナイト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カブト",
+            "raw_name_jp": "カブト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フシギダネ",
+            "raw_name_jp": "フシギダネ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホーホー",
+            "raw_name_jp": "ホーホー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラルトス",
+            "raw_name_jp": "ラルトス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タマザラシ",
+            "raw_name_jp": "タマザラシ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミツハニー",
+            "raw_name_jp": "ミツハニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マメパト",
+            "raw_name_jp": "マメパト",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンゴロ",
+            "raw_name_jp": "ダンゴロ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "コロモリ",
+            "raw_name_jp": "コロモリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モグリュー",
+            "raw_name_jp": "モグリュー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モンメン",
+            "raw_name_jp": "モンメン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤブクロン",
+            "raw_name_jp": "ヤブクロン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "マーイーカ",
+            "raw_name_jp": "マーイーカ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒドイデ",
+            "raw_name_jp": "ヒドイデ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "アマカジ",
+            "raw_name_jp": "アマカジ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホシガリス",
+            "raw_name_jp": "ホシガリス",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ウールー",
+            "raw_name_jp": "ウールー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サルノリ",
+            "raw_name_jp": "サルノリ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒバニー",
+            "raw_name_jp": "ヒバニー",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "メッソン",
+            "raw_name_jp": "メッソン",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ココガラ",
+            "raw_name_jp": "ココガラ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤクデ",
+            "raw_name_jp": "ヤクデ",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ミブリム",
+            "raw_name_jp": "ミブリム",
+            "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ワンリキー",
+            "raw_name_jp": "ワンリキー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "イーブイ",
+            "raw_name_jp": "イーブイ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ツボツボ",
+            "raw_name_jp": "ツボツボ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニューラ",
+            "raw_name_jp": "ニューラ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ホエルコ",
+            "raw_name_jp": "ホエルコ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヒンバス",
+            "raw_name_jp": "ヒンバス",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダルマッカ",
+            "raw_name_jp": "ダルマッカ",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ニャスパー",
+            "raw_name_jp": "ニャスパー",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サワムラー",
+            "raw_name_jp": "サワムラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エビワラー",
+            "raw_name_jp": "エビワラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "エレブー",
+            "raw_name_jp": "エレブー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ブーバー",
+            "raw_name_jp": "ブーバー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ラッキー",
+            "raw_name_jp": "ラッキー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "カポエラー",
+            "raw_name_jp": "カポエラー",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ヤミラミ",
+            "raw_name_jp": "ヤミラミ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ダンバル",
+            "raw_name_jp": "ダンバル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "フリージオ",
+            "raw_name_jp": "フリージオ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "モノズ",
+            "raw_name_jp": "モノズ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ナゲツケサル",
+            "raw_name_jp": "ナゲツケサル",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "ジジーロン",
+            "raw_name_jp": "ジジーロン",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "タイレーツ",
+            "raw_name_jp": "タイレーツ",
+            "level": "tier_3",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
             "is_active_tab": false
         }
     ],
@@ -2573,7 +4386,7 @@
             "link": "https://leekduck.com/events/duolingo-timed-research-2026/"
         },
         {
-            "title": "January Community Day Classic",
+            "title": "Treecko Community Day Classic",
             "type": "community-day",
             "start": "2027-01-02T14:00:00",
             "end": "2027-01-02T17:00:00",
@@ -2587,6 +4400,14 @@
             "end": "2027-01-04T20:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/new-years-2027/"
+        },
+        {
+            "title": "Dynamax Roggenrola during Max Monday",
+            "type": "max-mondays",
+            "start": "2027-01-04T06:00:00",
+            "end": "2027-01-04T21:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/max-mondays-2027-01-04/"
         },
         {
             "title": "GO Pass: December",
@@ -2629,6 +4450,22 @@
             "link": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/"
         },
         {
+            "title": "Mega Latios Raid Hour",
+            "type": "raid-hour",
+            "start": "2027-01-06T18:00:00",
+            "end": "2027-01-06T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/raidhour20270106/"
+        },
+        {
+            "title": "Machop Spotlight Hour",
+            "type": "pokémon-spotlight-hour",
+            "start": "2027-01-07T18:00:00",
+            "end": "2027-01-07T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
+        },
+        {
             "title": "Super Mega Raid Day",
             "type": "raid-day",
             "start": "2027-01-09T14:00:00",
@@ -2637,12 +4474,52 @@
             "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/"
         },
         {
+            "title": "Winter Marathon: Warming Up",
+            "type": "event",
+            "start": "2027-01-05T10:00:00",
+            "end": "2027-01-11T20:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+        },
+        {
+            "title": "Dynamax Slowpoke during Max Monday",
+            "type": "max-mondays",
+            "start": "2027-01-11T06:00:00",
+            "end": "2027-01-11T21:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/max-mondays-2027-01-11/"
+        },
+        {
             "title": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
             "type": "go-battle-league",
             "start": "2027-01-05T21:00:00+00:00",
             "end": "2027-01-12T21:00:00+00:00",
             "is_local_time": false,
             "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/"
+        },
+        {
+            "title": "Mega Latios in Mega Raids",
+            "type": "raid-battles",
+            "start": "2027-01-06T06:00:00",
+            "end": "2027-01-12T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/"
+        },
+        {
+            "title": "Mega Latias Raid Hour",
+            "type": "raid-hour",
+            "start": "2027-01-13T18:00:00",
+            "end": "2027-01-13T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/raidhour20270113/"
+        },
+        {
+            "title": "Shroomish Spotlight Hour",
+            "type": "pokémon-spotlight-hour",
+            "start": "2027-01-14T18:00:00",
+            "end": "2027-01-14T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/"
         },
         {
             "title": "adidas × Pokémon Timed Research",
@@ -2669,12 +4546,44 @@
             "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/"
         },
         {
+            "title": "Dynamax Mareanie during Max Monday",
+            "type": "max-mondays",
+            "start": "2027-01-18T06:00:00",
+            "end": "2027-01-18T21:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/max-mondays-2027-01-18/"
+        },
+        {
             "title": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
             "type": "go-battle-league",
             "start": "2027-01-12T21:00:00+00:00",
             "end": "2027-01-19T21:00:00+00:00",
             "is_local_time": false,
             "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/"
+        },
+        {
+            "title": "Mega Latias in Mega Raids",
+            "type": "raid-battles",
+            "start": "2027-01-13T06:00:00",
+            "end": "2027-01-19T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/"
+        },
+        {
+            "title": "Raikou, Entei, and Suicune Raid Hour",
+            "type": "raid-hour",
+            "start": "2027-01-20T18:00:00",
+            "end": "2027-01-20T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/raidhour20270120/"
+        },
+        {
+            "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+            "type": "pokémon-spotlight-hour",
+            "start": "2027-01-21T18:00:00",
+            "end": "2027-01-21T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
         },
         {
             "title": "Max Battle Day",
@@ -2685,6 +4594,22 @@
             "link": "https://leekduck.com/events/max-battle-day-january-2027/"
         },
         {
+            "title": "Gone Fishing",
+            "type": "event",
+            "start": "2027-01-19T10:00:00",
+            "end": "2027-01-25T20:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/gone-fishing-2027/"
+        },
+        {
+            "title": "Dynamax Trapinch during Max Monday",
+            "type": "max-mondays",
+            "start": "2027-01-25T06:00:00",
+            "end": "2027-01-25T21:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/max-mondays-2027-01-25/"
+        },
+        {
             "title": "Master League: Mega Edition and Master League | Daydream Destinations",
             "type": "go-battle-league",
             "start": "2027-01-19T21:00:00+00:00",
@@ -2693,12 +4618,68 @@
             "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/"
         },
         {
+            "title": "Mega Mawile in Mega Raids",
+            "type": "raid-battles",
+            "start": "2027-01-20T06:00:00",
+            "end": "2027-01-26T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/"
+        },
+        {
+            "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+            "type": "raid-battles",
+            "start": "2027-01-20T06:00:00",
+            "end": "2027-01-26T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/"
+        },
+        {
+            "title": "Reshiram Raid Hour",
+            "type": "raid-hour",
+            "start": "2027-01-27T18:00:00",
+            "end": "2027-01-27T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/raidhour20270127/"
+        },
+        {
+            "title": "Stunky Spotlight Hour",
+            "type": "pokémon-spotlight-hour",
+            "start": "2027-01-28T18:00:00",
+            "end": "2027-01-28T19:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
+        },
+        {
             "title": "Choose Your Path: Daydream Destinations (January 26, 2027)",
             "type": "choose-your-path",
             "start": "2027-01-26T10:00:00",
             "end": "2027-02-01T20:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+        },
+        {
+            "title": "Shadow Palkia in Shadow Raids",
+            "type": "raid-battles",
+            "start": "2027-01-06T06:00:00",
+            "end": "2027-02-02T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/"
+        },
+        {
+            "title": "Mega Steelix in Mega Raids",
+            "type": "raid-battles",
+            "start": "2027-01-27T06:00:00",
+            "end": "2027-02-02T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/"
+        },
+        {
+            "title": "Reshiram in 5-star Raid Battles",
+            "type": "raid-battles",
+            "start": "2027-01-27T06:00:00",
+            "end": "2027-02-02T22:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/"
         },
         {
             "title": "February Community Day",
@@ -3043,6 +5024,55 @@
             "tier": "5-star",
             "start": "2026-12-30T06:00:00",
             "end": "2027-01-05T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Mega Latios",
+            "tier": "Mega",
+            "start": "2027-01-06T06:00:00",
+            "end": "2027-01-12T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Mega Latias",
+            "tier": "Mega",
+            "start": "2027-01-13T06:00:00",
+            "end": "2027-01-19T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Mega Mawile",
+            "tier": "Mega",
+            "start": "2027-01-20T06:00:00",
+            "end": "2027-01-26T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Raikou, Entei, and Suicune",
+            "tier": "5-star",
+            "start": "2027-01-20T06:00:00",
+            "end": "2027-01-26T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Shadow Palkia",
+            "tier": "Shadow",
+            "start": "2027-01-06T06:00:00",
+            "end": "2027-02-02T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Mega Steelix",
+            "tier": "Mega",
+            "start": "2027-01-27T06:00:00",
+            "end": "2027-02-02T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Reshiram",
+            "tier": "5-star",
+            "start": "2027-01-27T06:00:00",
+            "end": "2027-02-02T22:00:00",
             "source": "leekduck"
         },
         {
