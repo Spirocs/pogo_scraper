@@ -1,124 +1,76 @@
 {
-    "last_updated": "2026-12-14T23:43:16.073268+00:00",
+    "last_updated": "2026-12-15T17:19:28.303863+00:00",
     "raids": [
-        {
-            "name": "Bagon",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Litten",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Frigibax",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Raichu",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Garchomp",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Rillaboom",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
         {
             "name": "Latias",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Latios",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Heatran",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Cobalion",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Terrakion",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Virizion",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Regieleki",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Regidrago",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
             "name": "Mega Gengar",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-14T20:00:00",
+            "start": "2026-12-14T20:00:00",
+            "end": "2026-12-15T22:00:00",
             "source": "leekduck"
         },
         {
@@ -176,182 +128,6 @@
             "start": "2026-12-02T06:00:00",
             "end": "2027-01-05T20:00:00",
             "source": "leekduck"
-        },
-        {
-            "name_jp": "ラティアス",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラティオス",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ヒードラン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "コバルオン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "テラキオン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ビリジオン",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "レジエレキ",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "レジドラゴ",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ディアルガ",
-            "tier": "5",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガゲンガー",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ライチュウ",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ガブリアス",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ゴリランダー",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "イワーク",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラプラス",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "オドシシ",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "タツベイ",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ニャビー",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "セビエ",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ミニリュウ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "サボネア",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "マーイーカ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "minpoke"
         },
         {
             "name_jp": "ラティアス",
@@ -450,7 +226,7 @@
             "source": "minpoke"
         },
         {
-            "name_jp": "ウォーグル",
+            "name_jp": "ウォーグル(ヒスイ)",
             "tier": "3",
             "is_shadow": false,
             "start": "2026-12-15T05:00:00",
@@ -4177,14 +3953,6 @@
         }
     ],
     "events": [
-        {
-            "title": "December Community Day 2026",
-            "type": "community-day",
-            "start": "2026-12-12T14:00:00",
-            "end": "2026-12-13T17:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/december-communityday2026/"
-        },
         {
             "title": "Pokémon Champions Celebration Event 2026",
             "type": "event",
