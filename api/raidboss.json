@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17T17:41:18.034773+00:00",
+    "last_updated": "2026-12-17T21:34:40.101945+00:00",
     "raids": [
         {
             "name": "Hisuian Growlithe",
@@ -3826,22 +3826,6 @@
     ],
     "events": [
         {
-            "title": "Mega Gengar in Mega Raids",
-            "type": "raid-battles",
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-15T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/"
-        },
-        {
-            "title": "Pokémon Champions Celebration 5-star Raid Battles",
-            "type": "raid-battles",
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-15T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/"
-        },
-        {
             "title": "Ho-Oh Raid Hour",
             "type": "raid-hour",
             "start": "2026-12-16T18:00:00",
@@ -4098,12 +4082,12 @@
             "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
         },
         {
-            "title": "Super Mega Raid Day",
+            "title": "Froslass Super Mega Raid Day",
             "type": "raid-day",
             "start": "2027-01-09T14:00:00",
-            "end": "2027-01-30T17:00:00",
+            "end": "2027-01-09T17:00:00",
             "is_local_time": true,
-            "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/"
+            "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
         },
         {
             "title": "Winter Marathon: Warming Up",
@@ -4280,6 +4264,14 @@
             "end": "2027-01-28T19:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
+        },
+        {
+            "title": "Super Mega Raid Day",
+            "type": "raid-day",
+            "start": "2027-01-30T14:00:00",
+            "end": "2027-01-30T17:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/"
         },
         {
             "title": "Choose Your Path: Daydream Destinations (January 26, 2027)",
@@ -4540,13 +4532,6 @@
             "source": "minpoke"
         },
         {
-            "name": "Mega Gengar",
-            "tier": "Mega",
-            "start": "2026-12-09T06:00:00",
-            "end": "2026-12-15T22:00:00",
-            "source": "leekduck"
-        },
-        {
             "name": "Armored Mewtwo",
             "tier": "5-star",
             "start": "2026-12-19T00:00:00",
@@ -4600,6 +4585,13 @@
             "tier": "5-star",
             "start": "2026-12-30T06:00:00",
             "end": "2027-01-05T22:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Froslass",
+            "tier": "Mega",
+            "start": "2027-01-09T14:00:00",
+            "end": "2027-01-09T17:00:00",
             "source": "leekduck"
         },
         {
