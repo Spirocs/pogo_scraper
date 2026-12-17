@@ -1,132 +1,76 @@
 {
-    "last_updated": "2026-12-16T20:30:02.968110+00:00",
+    "last_updated": "2026-12-17T03:43:37.555804+00:00",
     "raids": [
         {
-            "name": "Sableye",
+            "name": "Hisuian Growlithe",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Meditite",
+            "name": "Bronzor",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Timburr",
+            "name": "Helioptile",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Yamask",
+            "name": "Dedenne",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Wobbuffet",
+            "name": "Alolan Golem",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Chimecho",
+            "name": "Magneton",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Hisuian Braviary",
+            "name": "Alolan Marowak",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Latias",
+            "name": "Ho-Oh",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Latios",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Heatran",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Cobalion",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Terrakion",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Virizion",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Regieleki",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Regidrago",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Gengar",
+            "name": "Mega Skarmory",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-15T06:00:00",
-            "end": "2026-12-15T20:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
@@ -3882,30 +3826,6 @@
     ],
     "events": [
         {
-            "title": "Pokémon Champions Celebration Event 2026",
-            "type": "event",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
-        },
-        {
-            "title": "Dynamax Eevee during Max Monday",
-            "type": "max-mondays",
-            "start": "2026-12-14T06:00:00",
-            "end": "2026-12-14T21:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/max-mondays-2026-12-14/"
-        },
-        {
-            "title": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-            "type": "go-battle-league",
-            "start": "2026-12-08T21:00:00+00:00",
-            "end": "2026-12-15T21:00:00+00:00",
-            "is_local_time": false,
-            "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/"
-        },
-        {
             "title": "Mega Gengar in Mega Raids",
             "type": "raid-battles",
             "start": "2026-12-09T06:00:00",
@@ -4618,62 +4538,6 @@
             "start": "2026-12-02T05:00:00",
             "end": "2027-01-05T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Latias",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Latios",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Heatran",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Cobalion",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Terrakion",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Virizion",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Regieleki",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Regidrago",
-            "tier": "5-star",
-            "start": "2026-12-08T10:00:00",
-            "end": "2026-12-14T20:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Mega Gengar",
