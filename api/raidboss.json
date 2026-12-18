@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-18T02:56:50.905313+00:00",
+    "last_updated": "2026-12-18T11:42:11.895210+00:00",
     "raids": [
         {
             "name": "Hisuian Growlithe",
@@ -4122,14 +4122,6 @@
     ],
     "events": [
         {
-            "title": "Ho-Oh Raid Hour",
-            "type": "raid-hour",
-            "start": "2026-12-16T18:00:00",
-            "end": "2026-12-16T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/raidhour20261216/"
-        },
-        {
             "title": "Minior Showers: Geminids 2026",
             "type": "event",
             "start": "2026-12-11T17:00:00",
@@ -4448,6 +4440,14 @@
             "end": "2027-01-16T17:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/january-communityday2027/"
+        },
+        {
+            "title": "[Makeup] Gigantamax Inteleon Max Battle Day",
+            "type": "max-battles",
+            "start": "2027-01-17T14:00:00",
+            "end": "2027-01-17T17:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
         },
         {
             "title": "Choose Your Path: Daydream Destinations (January 12, 2027)",
