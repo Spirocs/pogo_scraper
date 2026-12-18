@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-18T16:59:43.278282+00:00",
+    "last_updated": "2026-12-18T21:23:13.129604+00:00",
     "raids": [
         {
             "name": "Hisuian Growlithe",
@@ -4122,14 +4122,6 @@
     ],
     "events": [
         {
-            "title": "Minior Showers: Geminids 2026",
-            "type": "event",
-            "start": "2026-12-11T17:00:00",
-            "end": "2026-12-16T23:59:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/minior-showers-geminids-2026/"
-        },
-        {
             "title": "Bergmite Spotlight Hour",
             "type": "pokémon-spotlight-hour",
             "start": "2026-12-17T18:00:00",
@@ -4576,6 +4568,14 @@
             "end": "2027-02-01T20:00:00",
             "is_local_time": true,
             "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/"
+        },
+        {
+            "title": "GO Pass: January",
+            "type": "go-pass",
+            "start": "2027-01-05T10:00:00",
+            "end": "2027-02-02T10:00:00",
+            "is_local_time": true,
+            "link": "https://leekduck.com/events/go-pass-january-2027/"
         },
         {
             "title": "Shadow Palkia in Shadow Raids",
