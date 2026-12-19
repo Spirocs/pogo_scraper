@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19T02:53:56.489103+00:00",
+    "last_updated": "2026-12-19T11:09:23.042832+00:00",
     "raids": [
         {
             "name": "Hisuian Growlithe",
@@ -4121,14 +4121,6 @@
         }
     ],
     "events": [
-        {
-            "title": "Bergmite Spotlight Hour",
-            "type": "pokémon-spotlight-hour",
-            "start": "2026-12-17T18:00:00",
-            "end": "2026-12-17T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
-        },
         {
             "title": "Clone Special Raid Day",
             "type": "raid-day",
