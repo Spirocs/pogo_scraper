@@ -1,44 +1,76 @@
 {
-    "last_updated": "2026-12-20T02:37:54.760478+00:00",
+    "last_updated": "2026-12-20T11:17:56.168765+00:00",
     "raids": [
         {
-            "name": "Clone Pikachu",
+            "name": "Hisuian Growlithe",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Clone Venusaur",
+            "name": "Bronzor",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Helioptile",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Dedenne",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Alolan Golem",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Clone Charizard",
+            "name": "Magneton",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Clone Blastoise",
+            "name": "Alolan Marowak",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Armored Mewtwo",
+            "name": "Ho-Oh",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Mega Skarmory",
+            "tier": "Mega",
+            "is_shadow": false,
+            "start": "2026-12-16T06:00:00",
+            "end": "2026-12-22T10:00:00",
             "source": "leekduck"
         },
         {
@@ -223,46 +255,6 @@
             "is_shadow": true,
             "start": "2026-12-16T05:00:00",
             "end": "2026-12-22T10:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "アーマードミュウツー",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "フシギバナ(コピー)",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "リザードン(コピー)",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "カメックス(コピー)",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ピカチュウ(コピー)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-19T06:00:00",
-            "end": "2026-12-19T21:00:00",
             "source": "minpoke"
         },
         {
