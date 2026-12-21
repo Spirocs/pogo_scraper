@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-20T20:50:40.077442+00:00",
+    "last_updated": "2026-12-21T02:53:57.681567+00:00",
     "raids": [
         {
             "name": "Hisuian Growlithe",
@@ -522,7 +522,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ゼニガメ",
@@ -531,7 +531,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ピカチュウ",
@@ -540,7 +540,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "キャタピー",
@@ -549,7 +549,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ガーディ",
@@ -558,7 +558,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ケーシィ",
@@ -567,7 +567,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ゴース",
@@ -576,7 +576,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "クラブ",
@@ -585,7 +585,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "サイホーン",
@@ -594,7 +594,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "コイキング",
@@ -603,7 +603,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "オムナイト",
@@ -612,7 +612,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "カブト",
@@ -621,7 +621,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "フシギダネ",
@@ -630,7 +630,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ホーホー",
@@ -639,7 +639,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ラルトス",
@@ -648,7 +648,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ナックラー",
@@ -657,7 +657,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "タマザラシ",
@@ -666,7 +666,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ミツハニー",
@@ -675,7 +675,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "マメパト",
@@ -684,7 +684,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ダンゴロ",
@@ -693,7 +693,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "コロモリ",
@@ -702,7 +702,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "モグリュー",
@@ -711,7 +711,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "モンメン",
@@ -720,7 +720,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ヤブクロン",
@@ -729,7 +729,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "マーイーカ",
@@ -738,7 +738,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "アマカジ",
@@ -747,7 +747,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ホシガリス",
@@ -756,7 +756,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ウールー",
@@ -765,7 +765,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "サルノリ",
@@ -774,7 +774,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ヒバニー",
@@ -783,7 +783,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "メッソン",
@@ -792,7 +792,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ココガラ",
@@ -801,7 +801,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ヤクデ",
@@ -810,7 +810,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ミブリム",
@@ -819,7 +819,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "イーブイ",
@@ -828,7 +828,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ワンリキー",
@@ -837,7 +837,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ツボツボ",
@@ -846,7 +846,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ニューラ",
@@ -855,7 +855,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ホエルコ",
@@ -864,7 +864,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ヒンバス",
@@ -873,7 +873,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ダルマッカ",
@@ -882,7 +882,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ニャスパー",
@@ -891,7 +891,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "サワムラー",
@@ -900,7 +900,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "エビワラー",
@@ -909,7 +909,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "エレブー",
@@ -918,7 +918,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ブーバー",
@@ -927,7 +927,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ラッキー",
@@ -936,7 +936,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "カポエラー",
@@ -945,7 +945,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ヤミラミ",
@@ -954,7 +954,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ダンバル",
@@ -963,7 +963,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "フリージオ",
@@ -972,7 +972,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "モノズ",
@@ -981,7 +981,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ナゲツケサル",
@@ -990,7 +990,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "ジジーロン",
@@ -999,7 +999,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "タイレーツ",
@@ -1008,7 +1008,7 @@
             "is_gmax": false,
             "start": "2026-12-14T06:00:00",
             "end": "2026-12-20T21:00:00",
-            "is_active_tab": true
+            "is_active_tab": false
         },
         {
             "name_jp": "サンド(アローラ)",
@@ -1017,7 +1017,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ヒトカゲ",
@@ -1026,7 +1026,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ゼニガメ",
@@ -1035,7 +1035,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ピカチュウ",
@@ -1044,7 +1044,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "キャタピー",
@@ -1053,7 +1053,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ガーディ",
@@ -1062,7 +1062,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ケーシィ",
@@ -1071,7 +1071,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ゴース",
@@ -1080,7 +1080,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "クラブ",
@@ -1089,7 +1089,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "サイホーン",
@@ -1098,7 +1098,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "コイキング",
@@ -1107,7 +1107,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "オムナイト",
@@ -1116,7 +1116,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "カブト",
@@ -1125,7 +1125,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "フシギダネ",
@@ -1134,7 +1134,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ホーホー",
@@ -1143,7 +1143,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ラルトス",
@@ -1152,7 +1152,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ナックラー",
@@ -1161,7 +1161,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "タマザラシ",
@@ -1170,7 +1170,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ミツハニー",
@@ -1179,7 +1179,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "マメパト",
@@ -1188,7 +1188,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ダンゴロ",
@@ -1197,7 +1197,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "コロモリ",
@@ -1206,7 +1206,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "モグリュー",
@@ -1215,7 +1215,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "モンメン",
@@ -1224,7 +1224,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ヤブクロン",
@@ -1233,7 +1233,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "マーイーカ",
@@ -1242,7 +1242,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "アマカジ",
@@ -1251,7 +1251,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ホシガリス",
@@ -1260,7 +1260,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ウールー",
@@ -1269,7 +1269,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "サルノリ",
@@ -1278,7 +1278,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ヒバニー",
@@ -1287,7 +1287,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "メッソン",
@@ -1296,7 +1296,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ココガラ",
@@ -1305,7 +1305,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ヤクデ",
@@ -1314,7 +1314,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ミブリム",
@@ -1323,7 +1323,16 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-12-21T06:00:00",
+            "end": "2026-12-27T21:00:00",
+            "is_active_tab": true
         },
         {
             "name_jp": "ワンリキー",
@@ -1332,7 +1341,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "イーブイ",
@@ -1341,7 +1350,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ツボツボ",
@@ -1350,7 +1359,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ニューラ",
@@ -1359,7 +1368,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ホエルコ",
@@ -1368,7 +1377,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ヒンバス",
@@ -1377,7 +1386,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ダルマッカ",
@@ -1386,7 +1395,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ニャスパー",
@@ -1395,7 +1404,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "サワムラー",
@@ -1404,7 +1413,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "エビワラー",
@@ -1413,7 +1422,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "エレブー",
@@ -1422,7 +1431,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ブーバー",
@@ -1431,7 +1440,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ラッキー",
@@ -1440,7 +1449,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "カポエラー",
@@ -1449,7 +1458,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ヤミラミ",
@@ -1458,7 +1467,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ダンバル",
@@ -1467,7 +1476,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "フリージオ",
@@ -1476,7 +1485,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "モノズ",
@@ -1485,7 +1494,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ナゲツケサル",
@@ -1494,7 +1503,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "ジジーロン",
@@ -1503,7 +1512,7 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "タイレーツ",
@@ -1512,20 +1521,11 @@
             "is_gmax": false,
             "start": "2026-12-21T06:00:00",
             "end": "2026-12-27T21:00:00",
-            "is_active_tab": false
+            "is_active_tab": true
         },
         {
             "name_jp": "コイキング",
             "raw_name_jp": "コイキング",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-12-28T06:00:00",
-            "end": "2027-01-03T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "サンド(アローラ)",
-            "raw_name_jp": "サンド(アローラ)",
             "level": "tier_1",
             "is_gmax": false,
             "start": "2026-12-28T06:00:00",
@@ -1824,6 +1824,15 @@
             "name_jp": "ミブリム",
             "raw_name_jp": "ミブリム",
             "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-12-28T06:00:00",
+            "end": "2027-01-03T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_2",
             "is_gmax": false,
             "start": "2026-12-28T06:00:00",
             "end": "2027-01-03T21:00:00",
@@ -2028,15 +2037,6 @@
             "is_active_tab": false
         },
         {
-            "name_jp": "サンド(アローラ)",
-            "raw_name_jp": "サンド(アローラ)",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-01-04T06:00:00",
-            "end": "2026-01-10T21:00:00",
-            "is_active_tab": false
-        },
-        {
             "name_jp": "ヒトカゲ",
             "raw_name_jp": "ヒトカゲ",
             "level": "tier_1",
@@ -2328,6 +2328,15 @@
             "name_jp": "ミブリム",
             "raw_name_jp": "ミブリム",
             "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-04T06:00:00",
+            "end": "2026-01-10T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_2",
             "is_gmax": false,
             "start": "2026-01-04T06:00:00",
             "end": "2026-01-10T21:00:00",
@@ -2532,15 +2541,6 @@
             "is_active_tab": false
         },
         {
-            "name_jp": "サンド(アローラ)",
-            "raw_name_jp": "サンド(アローラ)",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-01-11T06:00:00",
-            "end": "2026-01-17T21:00:00",
-            "is_active_tab": false
-        },
-        {
             "name_jp": "ヒトカゲ",
             "raw_name_jp": "ヒトカゲ",
             "level": "tier_1",
@@ -2841,6 +2841,15 @@
             "name_jp": "ミブリム",
             "raw_name_jp": "ミブリム",
             "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-11T06:00:00",
+            "end": "2026-01-17T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_2",
             "is_gmax": false,
             "start": "2026-01-11T06:00:00",
             "end": "2026-01-17T21:00:00",
@@ -3045,15 +3054,6 @@
             "is_active_tab": false
         },
         {
-            "name_jp": "サンド(アローラ)",
-            "raw_name_jp": "サンド(アローラ)",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-01-18T06:00:00",
-            "end": "2026-01-24T21:00:00",
-            "is_active_tab": false
-        },
-        {
             "name_jp": "ヒトカゲ",
             "raw_name_jp": "ヒトカゲ",
             "level": "tier_1",
@@ -3369,6 +3369,15 @@
             "is_active_tab": false
         },
         {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_2",
+            "is_gmax": false,
+            "start": "2026-01-18T06:00:00",
+            "end": "2026-01-24T21:00:00",
+            "is_active_tab": false
+        },
+        {
             "name_jp": "ワンリキー",
             "raw_name_jp": "ワンリキー",
             "level": "tier_2",
@@ -3560,15 +3569,6 @@
         {
             "name_jp": "ナックラー",
             "raw_name_jp": "ナックラー",
-            "level": "tier_1",
-            "is_gmax": false,
-            "start": "2026-01-25T06:00:00",
-            "end": "2026-01-31T21:00:00",
-            "is_active_tab": false
-        },
-        {
-            "name_jp": "サンド(アローラ)",
-            "raw_name_jp": "サンド(アローラ)",
             "level": "tier_1",
             "is_gmax": false,
             "start": "2026-01-25T06:00:00",
@@ -3885,6 +3885,15 @@
             "name_jp": "ミブリム",
             "raw_name_jp": "ミブリム",
             "level": "tier_1",
+            "is_gmax": false,
+            "start": "2026-01-25T06:00:00",
+            "end": "2026-01-31T21:00:00",
+            "is_active_tab": false
+        },
+        {
+            "name_jp": "サンド(アローラ)",
+            "raw_name_jp": "サンド(アローラ)",
+            "level": "tier_2",
             "is_gmax": false,
             "start": "2026-01-25T06:00:00",
             "end": "2026-01-31T21:00:00",
