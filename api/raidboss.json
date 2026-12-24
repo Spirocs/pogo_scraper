@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-24T12:53:26.878776+00:00",
+    "last_updated": "2026-12-24T22:16:58.216122+00:00",
     "raids": [
         {
             "name": "Dedenne wearing Holiday Attire",
@@ -3340,22 +3340,6 @@
     ],
     "events": [
         {
-            "title": "Ho-Oh in 5-star Raid Battles",
-            "type": "raid-battles",
-            "start": "2026-12-16T06:00:00",
-            "end": "2026-12-22T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/"
-        },
-        {
-            "title": "Mega Skarmory in Mega Raids",
-            "type": "raid-battles",
-            "start": "2026-12-16T06:00:00",
-            "end": "2026-12-22T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/"
-        },
-        {
             "title": "Lugia Raid Hour",
             "type": "raid-hour",
             "start": "2026-12-23T18:00:00",
@@ -4004,20 +3988,6 @@
             "start": "2026-12-02T05:00:00",
             "end": "2027-01-05T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Ho-Oh",
-            "tier": "5-star",
-            "start": "2026-12-16T06:00:00",
-            "end": "2026-12-22T22:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Skarmory",
-            "tier": "Mega",
-            "start": "2026-12-16T06:00:00",
-            "end": "2026-12-22T22:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Mega Glalie",
