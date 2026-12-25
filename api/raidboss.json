@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-25T12:45:16.416836+00:00",
+    "last_updated": "2026-12-25T22:15:27.057760+00:00",
     "raids": [
         {
             "name": "Dedenne wearing Holiday Attire",
@@ -3339,14 +3339,6 @@
         }
     ],
     "events": [
-        {
-            "title": "Lugia Raid Hour",
-            "type": "raid-hour",
-            "start": "2026-12-23T18:00:00",
-            "end": "2026-12-23T19:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/raidhour20261223/"
-        },
         {
             "title": "Delibird Spotlight Hour",
             "type": "pokémon-spotlight-hour",
