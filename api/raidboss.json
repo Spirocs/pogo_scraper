@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-28T14:58:34.083683+00:00",
+    "last_updated": "2026-12-29T01:19:44.785363+00:00",
     "raids": [
         {
             "name": "Dedenne wearing Holiday Attire",
@@ -282,6 +282,30 @@
             "source": "minpoke"
         },
         {
+            "name_jp": "ライチュウ(アローラ)",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "オコリザル",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "アブソル",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
             "name_jp": "イワーク",
             "tier": "3",
             "is_shadow": true,
@@ -301,6 +325,38 @@
             "name_jp": "オドシシ",
             "tier": "3",
             "is_shadow": true,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ワンリキー",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ニャスパー",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "カチコール",
+            "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-29T05:00:00",
+            "end": "2026-12-29T10:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "コジオ",
+            "tier": "1",
+            "is_shadow": false,
             "start": "2026-12-29T05:00:00",
             "end": "2026-12-29T10:00:00",
             "source": "minpoke"
@@ -354,6 +410,54 @@
             "source": "minpoke"
         },
         {
+            "name_jp": "ライチュウ(アローラ)",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-29T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "オコリザル",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-29T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "アブソル",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-29T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "イワーク",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-29T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "ラプラス",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-29T21:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "オドシシ",
+            "tier": "3",
+            "is_shadow": true,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-29T21:00:00",
+            "source": "minpoke"
+        },
+        {
             "name_jp": "ピカチュウ(パーティトップハット)",
             "tier": "1",
             "is_shadow": false,
@@ -396,30 +500,6 @@
         {
             "name_jp": "マーイーカ",
             "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "イワーク",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラプラス",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "オドシシ",
-            "tier": "3",
             "is_shadow": true,
             "start": "2026-12-29T10:00:00",
             "end": "2026-12-29T21:00:00",
@@ -3106,14 +3186,6 @@
         }
     ],
     "events": [
-        {
-            "title": "Chingling Hatch Day",
-            "type": "event",
-            "start": "2026-12-26T11:00:00",
-            "end": "2026-12-26T17:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/chingling-hatch-day-2026/"
-        },
         {
             "title": "Winter Holiday 2026",
             "type": "event",
