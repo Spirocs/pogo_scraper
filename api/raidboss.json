@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-29T22:54:23.551260+00:00",
+    "last_updated": "2026-12-30T03:56:02.217863+00:00",
     "raids": [
         {
             "name": "Party Top Hat Pikachu",
@@ -267,6 +267,14 @@
         },
         {
             "name_jp": "ボスゴドラ",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-30T05:00:00",
+            "end": "2027-01-04T20:00:00",
+            "source": "minpoke"
+        },
+        {
+            "name_jp": "クレベース(ヒスイ)",
             "tier": "3",
             "is_shadow": false,
             "start": "2026-12-30T05:00:00",
