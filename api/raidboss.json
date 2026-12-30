@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30T03:56:02.217863+00:00",
+    "last_updated": "2026-12-30T13:17:28.474805+00:00",
     "raids": [
         {
             "name": "Party Top Hat Pikachu",
@@ -20,6 +20,30 @@
         {
             "name": "Hoothoot wearing a New Year's outfit",
             "tier": "1",
+            "is_shadow": false,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-30T06:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Alolan Raichu",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-30T06:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Primeape",
+            "tier": "3",
+            "is_shadow": false,
+            "start": "2026-12-29T10:00:00",
+            "end": "2026-12-30T06:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Absol",
+            "tier": "3",
             "is_shadow": false,
             "start": "2026-12-29T10:00:00",
             "end": "2026-12-30T06:00:00",
@@ -96,126 +120,6 @@
             "start": "2026-12-02T06:00:00",
             "end": "2027-01-05T20:00:00",
             "source": "leekduck"
-        },
-        {
-            "name_jp": "ルギア",
-            "tier": "5",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ディアルガ",
-            "tier": "5",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガオニゴーリ",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ライチュウ(アローラ)",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "オコリザル",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "アブソル",
-            "tier": "3",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "イワーク",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ラプラス",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "オドシシ",
-            "tier": "3",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ピカチュウ(パーティトップハット)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "プリン(リボン)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ホーホー(新年)",
-            "tier": "1",
-            "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ミニリュウ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "サボネア",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "マーイーカ",
-            "tier": "1",
-            "is_shadow": true,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-29T21:00:00",
-            "source": "minpoke"
         },
         {
             "name_jp": "トルネロス(れいじゅう)",
