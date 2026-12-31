@@ -1,68 +1,84 @@
 {
-    "last_updated": "2026-12-31T13:35:35.117133+00:00",
+    "last_updated": "2026-12-31T22:54:21.259958+00:00",
     "raids": [
         {
             "name": "Party Top Hat Pikachu",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Jigglypuff wearing a ribbon",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
             "name": "Hoothoot wearing a New Year's outfit",
             "tier": "1",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Alolan Raichu",
+            "name": "Galarian Mr. Mime",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Primeape",
+            "name": "Aggron",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Absol",
+            "name": "Hisuian Avalugg",
             "tier": "3",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Lugia",
+            "name": "Tornadus (Therian)",
             "tier": "5",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
-            "name": "Mega Glalie",
+            "name": "Thundurus (Therian)",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Landorus (Therian)",
+            "tier": "5",
+            "is_shadow": false,
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
+            "source": "leekduck"
+        },
+        {
+            "name": "Mega Falinks",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-29T10:00:00",
-            "end": "2026-12-30T06:00:00",
+            "start": "2026-12-30T06:00:00",
+            "end": "2027-01-04T20:00:00",
             "source": "leekduck"
         },
         {
@@ -2827,54 +2843,6 @@
     ],
     "events": [
         {
-            "title": "Winter Holiday 2026",
-            "type": "event",
-            "start": "2026-12-22T10:00:00",
-            "end": "2026-12-28T20:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/winter-holiday-2026/"
-        },
-        {
-            "title": "Holiday Gift Timed Research",
-            "type": "timed-research",
-            "start": "2026-12-25T00:00:00",
-            "end": "2026-12-28T20:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/holiday-gift-timed-research/"
-        },
-        {
-            "title": "Dynamax Magikarp during Max Monday",
-            "type": "max-mondays",
-            "start": "2026-12-28T06:00:00",
-            "end": "2026-12-28T21:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/max-mondays-2026-12-28/"
-        },
-        {
-            "title": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-            "type": "go-battle-league",
-            "start": "2026-12-22T21:00:00+00:00",
-            "end": "2026-12-29T21:00:00+00:00",
-            "is_local_time": false,
-            "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/"
-        },
-        {
-            "title": "Lugia in 5-star Raid Battles",
-            "type": "raid-battles",
-            "start": "2026-12-23T06:00:00",
-            "end": "2026-12-29T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/"
-        },
-        {
-            "title": "Mega Glalie in Mega Raids",
-            "type": "raid-battles",
-            "start": "2026-12-23T06:00:00",
-            "end": "2026-12-29T22:00:00",
-            "is_local_time": true,
-            "link": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/"
-        },
-        {
             "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
             "type": "raid-hour",
             "start": "2026-12-30T18:00:00",
@@ -3357,121 +3325,76 @@
     ],
     "scheduled_bosses": [
         {
-            "name_jp": "レジドラゴ",
+            "name_jp": "メガラティオス",
             "tier": "5-star",
             "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-09T05:00:00",
+            "start": "2026-01-06T05:00:00",
+            "end": "2026-01-13T05:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "ホウオウ",
+            "name_jp": "メガラティアス",
             "tier": "5-star",
             "is_shadow": false,
-            "start": "2026-12-16T05:00:00",
-            "end": "2026-12-23T05:00:00",
+            "start": "2026-01-13T05:00:00",
+            "end": "2026-01-20T05:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "ルギア",
+            "name_jp": "エンテイ",
             "tier": "5-star",
             "is_shadow": false,
-            "start": "2026-12-23T05:00:00",
-            "end": "2026-12-30T05:00:00",
+            "start": "2026-01-20T05:00:00",
+            "end": "2026-01-27T05:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "トルネロス(れいじゅう)",
+            "name_jp": "スイクン",
             "tier": "5-star",
             "is_shadow": false,
-            "start": "2026-12-30T05:00:00",
-            "end": "2027-01-05T21:00:00",
+            "start": "2026-01-20T05:00:00",
+            "end": "2026-01-27T05:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "ボルトロス(れいじゅう)",
+            "name_jp": "ライコウ",
             "tier": "5-star",
             "is_shadow": false,
-            "start": "2026-12-30T05:00:00",
-            "end": "2027-01-05T21:00:00",
+            "start": "2026-01-20T05:00:00",
+            "end": "2026-01-27T05:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "ランドロス(れいじゅう)",
+            "name_jp": "レシラム",
             "tier": "5-star",
             "is_shadow": false,
-            "start": "2026-12-30T05:00:00",
-            "end": "2027-01-05T21:00:00",
+            "start": "2026-01-27T05:00:00",
+            "end": "2026-02-02T21:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "メガヤドラン",
+            "name_jp": "メガクチート",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-02T05:00:00",
-            "end": "2026-12-09T05:00:00",
+            "start": "2026-01-20T05:00:00",
+            "end": "2026-01-27T05:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "メガゲンガー",
+            "name_jp": "メガハガネール",
             "tier": "Mega",
             "is_shadow": false,
-            "start": "2026-12-09T05:00:00",
-            "end": "2026-12-16T05:00:00",
+            "start": "2026-01-27T05:00:00",
+            "end": "2026-02-02T21:00:00",
             "source": "minpoke"
         },
         {
-            "name_jp": "メガエアームド",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-16T05:00:00",
-            "end": "2026-12-23T05:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガオニゴーリ",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-23T05:00:00",
-            "end": "2026-12-30T05:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "メガタイレーツ",
-            "tier": "Mega",
-            "is_shadow": false,
-            "start": "2026-12-30T05:00:00",
-            "end": "2027-01-05T21:00:00",
-            "source": "minpoke"
-        },
-        {
-            "name_jp": "ディアルガ",
+            "name_jp": "パルキア",
             "tier": "Shadow",
             "is_shadow": true,
-            "start": "2026-12-02T05:00:00",
-            "end": "2027-01-05T21:00:00",
+            "start": "2026-01-06T05:00:00",
+            "end": "2026-02-02T21:00:00",
             "source": "minpoke"
-        },
-        {
-            "name": "Mega Glalie",
-            "tier": "Mega",
-            "start": "2026-12-22T10:00:00",
-            "end": "2026-12-28T20:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Lugia",
-            "tier": "5-star",
-            "start": "2026-12-23T06:00:00",
-            "end": "2026-12-29T22:00:00",
-            "source": "leekduck"
-        },
-        {
-            "name": "Mega Glalie",
-            "tier": "Mega",
-            "start": "2026-12-23T06:00:00",
-            "end": "2026-12-29T22:00:00",
-            "source": "leekduck"
         },
         {
             "name": "Shadow Dialga",
